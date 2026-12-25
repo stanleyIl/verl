@@ -11,6 +11,7 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+from .autograd import flash_kl_autograd
 from .reference import flash_kl_reference
 
-__all__ = ["flash_kl_reference"]
+__all__ = ["flash_kl_autograd", "flash_kl_reference"]
